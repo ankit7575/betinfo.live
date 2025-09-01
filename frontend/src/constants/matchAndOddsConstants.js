@@ -1,0 +1,127 @@
+// src/constants/matchConstants.js
+// Pure Redux action type constants — no URLs or API helpers.
+
+/* -----------------------------------------
+ * Provider passthroughs (find sportId / comps)
+ * ----------------------------------------- */
+export const PROVIDER_LIST_EVENT_TYPES_REQUEST = 'PROVIDER_LIST_EVENT_TYPES_REQUEST';
+export const PROVIDER_LIST_EVENT_TYPES_SUCCESS = 'PROVIDER_LIST_EVENT_TYPES_SUCCESS';
+export const PROVIDER_LIST_EVENT_TYPES_FAIL    = 'PROVIDER_LIST_EVENT_TYPES_FAIL';
+
+export const PROVIDER_GET_COMPETITIONS_REQUEST = 'PROVIDER_GET_COMPETITIONS_REQUEST';
+export const PROVIDER_GET_COMPETITIONS_SUCCESS = 'PROVIDER_GET_COMPETITIONS_SUCCESS';
+export const PROVIDER_GET_COMPETITIONS_FAIL    = 'PROVIDER_GET_COMPETITIONS_FAIL';
+
+/* -----------------------------------------
+ * Matches (DB + provider-built)
+ * ----------------------------------------- */
+export const LIST_MATCHES_REQUEST = 'LIST_MATCHES_REQUEST';
+export const LIST_MATCHES_SUCCESS = 'LIST_MATCHES_SUCCESS';
+export const LIST_MATCHES_FAIL    = 'LIST_MATCHES_FAIL';
+
+/* Live matches summary across all sports (controller: listAllLiveMatches) */
+export const LIST_ALL_LIVE_MATCHES_REQUEST = 'LIST_ALL_LIVE_MATCHES_REQUEST';
+export const LIST_ALL_LIVE_MATCHES_SUCCESS = 'LIST_ALL_LIVE_MATCHES_SUCCESS';
+export const LIST_ALL_LIVE_MATCHES_FAIL    = 'LIST_ALL_LIVE_MATCHES_FAIL';
+
+export const SPORT_MATCHES_REQUEST = 'SPORT_MATCHES_REQUEST';
+export const SPORT_MATCHES_SUCCESS = 'SPORT_MATCHES_SUCCESS';
+export const SPORT_MATCHES_FAIL    = 'SPORT_MATCHES_FAIL';
+
+export const TENNIS_MATCHES_REQUEST = 'TENNIS_MATCHES_REQUEST';
+export const TENNIS_MATCHES_SUCCESS = 'TENNIS_MATCHES_SUCCESS';
+export const TENNIS_MATCHES_FAIL    = 'TENNIS_MATCHES_FAIL';
+
+export const SOCCER_MATCHES_REQUEST = 'SOCCER_MATCHES_REQUEST';
+export const SOCCER_MATCHES_SUCCESS = 'SOCCER_MATCHES_SUCCESS';
+export const SOCCER_MATCHES_FAIL    = 'SOCCER_MATCHES_FAIL';
+
+export const MATCH_DETAILS_REQUEST = 'MATCH_DETAILS_REQUEST';
+export const MATCH_DETAILS_SUCCESS = 'MATCH_DETAILS_SUCCESS';
+export const MATCH_DETAILS_FAIL    = 'MATCH_DETAILS_FAIL';
+
+/* -----------------------------------------
+ * Live odds stream
+ * ----------------------------------------- */
+export const LIVE_ODDS_SUBSCRIBE_REQUEST = 'LIVE_ODDS_SUBSCRIBE_REQUEST';
+export const LIVE_ODDS_SUBSCRIBE_SUCCESS = 'LIVE_ODDS_SUBSCRIBE_SUCCESS';
+export const LIVE_ODDS_SUBSCRIBE_FAIL    = 'LIVE_ODDS_SUBSCRIBE_FAIL';
+
+export const LIVE_ODDS_MESSAGE     = 'LIVE_ODDS_MESSAGE';
+export const LIVE_ODDS_UNSUBSCRIBE = 'LIVE_ODDS_UNSUBSCRIBE';
+
+/* -----------------------------------------
+ * Admin flags
+ * ----------------------------------------- */
+export const MATCH_UPDATE_SELECTED_REQUEST = 'MATCH_UPDATE_SELECTED_REQUEST';
+export const MATCH_UPDATE_SELECTED_SUCCESS = 'MATCH_UPDATE_SELECTED_SUCCESS';
+export const MATCH_UPDATE_SELECTED_FAIL    = 'MATCH_UPDATE_SELECTED_FAIL';
+
+export const MATCH_UPDATE_ADMIN_STATUS_REQUEST = 'MATCH_UPDATE_ADMIN_STATUS_REQUEST';
+export const MATCH_UPDATE_ADMIN_STATUS_SUCCESS = 'MATCH_UPDATE_ADMIN_STATUS_SUCCESS';
+export const MATCH_UPDATE_ADMIN_STATUS_FAIL    = 'MATCH_UPDATE_ADMIN_STATUS_FAIL';
+
+/* -----------------------------------------
+ * Admin odds + auto-calc
+ * ----------------------------------------- */
+export const ADMIN_ADD_ODDS_REQUEST = 'ADMIN_ADD_ODDS_REQUEST';
+export const ADMIN_ADD_ODDS_SUCCESS = 'ADMIN_ADD_ODDS_SUCCESS';
+export const ADMIN_ADD_ODDS_FAIL    = 'ADMIN_ADD_ODDS_FAIL';
+
+export const ADMIN_AUTO_CALC_ODDS_REQUEST = 'ADMIN_AUTO_CALC_ODDS_REQUEST';
+export const ADMIN_AUTO_CALC_ODDS_SUCCESS = 'ADMIN_AUTO_CALC_ODDS_SUCCESS';
+export const ADMIN_AUTO_CALC_ODDS_FAIL    = 'ADMIN_AUTO_CALC_ODDS_FAIL';
+
+/* -----------------------------------------
+ * User odds / history
+ * ----------------------------------------- */
+export const USER_ADD_ODDS_REQUEST = 'USER_ADD_ODDS_REQUEST';
+export const USER_ADD_ODDS_SUCCESS = 'USER_ADD_ODDS_SUCCESS';
+export const USER_ADD_ODDS_FAIL    = 'USER_ADD_ODDS_FAIL';
+
+export const USER_GET_ODDS_INVESTMENT_REQUEST = 'USER_GET_ODDS_INVESTMENT_REQUEST';
+export const USER_GET_ODDS_INVESTMENT_SUCCESS = 'USER_GET_ODDS_INVESTMENT_SUCCESS';
+export const USER_GET_ODDS_INVESTMENT_FAIL    = 'USER_GET_ODDS_INVESTMENT_FAIL';
+
+export const USER_UPDATE_ODDS_HISTORY_REQUEST = 'USER_UPDATE_ODDS_HISTORY_REQUEST';
+export const USER_UPDATE_ODDS_HISTORY_SUCCESS = 'USER_UPDATE_ODDS_HISTORY_SUCCESS';
+export const USER_UPDATE_ODDS_HISTORY_FAIL    = 'USER_UPDATE_ODDS_HISTORY_FAIL';
+
+/* -----------------------------------------
+ * Investments (user/admin/global)
+ * ----------------------------------------- */
+export const USER_ADD_INVESTMENT_REQUEST = 'USER_ADD_INVESTMENT_REQUEST';
+export const USER_ADD_INVESTMENT_SUCCESS = 'USER_ADD_INVESTMENT_SUCCESS';
+export const USER_ADD_INVESTMENT_FAIL    = 'USER_ADD_INVESTMENT_FAIL';
+
+export const ADMIN_ADD_INVESTMENT_REQUEST = 'ADMIN_ADD_INVESTMENT_REQUEST';
+export const ADMIN_ADD_INVESTMENT_SUCCESS = 'ADMIN_ADD_INVESTMENT_SUCCESS';
+export const ADMIN_ADD_INVESTMENT_FAIL    = 'ADMIN_ADD_INVESTMENT_FAIL';
+
+export const MANAGE_USER_INVESTMENT_REQUEST = 'MANAGE_USER_INVESTMENT_REQUEST';
+export const MANAGE_USER_INVESTMENT_SUCCESS = 'MANAGE_USER_INVESTMENT_SUCCESS';
+export const MANAGE_USER_INVESTMENT_FAIL    = 'MANAGE_USER_INVESTMENT_FAIL';
+
+/* -----------------------------------------
+ * Scoreboard + admin laying views
+ * ----------------------------------------- */
+export const SCOREBOARD_REQUEST = 'SCOREBOARD_REQUEST';
+export const SCOREBOARD_SUCCESS = 'SCOREBOARD_SUCCESS';
+export const SCOREBOARD_FAIL    = 'SCOREBOARD_FAIL';
+
+export const ADMIN_LAYING_LATEST_REQUEST = 'ADMIN_LAYING_LATEST_REQUEST';
+export const ADMIN_LAYING_LATEST_SUCCESS = 'ADMIN_LAYING_LATEST_SUCCESS';
+export const ADMIN_LAYING_LATEST_FAIL    = 'ADMIN_LAYING_LATEST_FAIL';
+
+export const ADMIN_LAYING_HISTORY_REQUEST = 'ADMIN_LAYING_HISTORY_REQUEST';
+export const ADMIN_LAYING_HISTORY_SUCCESS = 'ADMIN_LAYING_HISTORY_SUCCESS';
+export const ADMIN_LAYING_HISTORY_FAIL    = 'ADMIN_LAYING_HISTORY_FAIL';
+
+
+export const GET_BETFAIR_ODDS_FOR_RUNNER_REQUEST = 'GET_BETFAIR_ODDS_FOR_RUNNER_REQUEST';
+export const GET_BETFAIR_ODDS_FOR_RUNNER_SUCCESS = 'GET_BETFAIR_ODDS_FOR_RUNNER_SUCCESS';
+export const GET_BETFAIR_ODDS_FOR_RUNNER_FAIL    = 'GET_BETFAIR_ODDS_FOR_RUNNER_FAIL';
+/* -----------------------------------------
+ * Misc
+ * ----------------------------------------- */
+export const MATCH_CLEAR_ERRORS = 'MATCH_CLEAR_ERRORS';

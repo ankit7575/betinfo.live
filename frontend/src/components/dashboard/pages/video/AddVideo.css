@@ -1,0 +1,84 @@
+.add-video-card {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 24px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.card-title {
+  margin-bottom: 16px;
+  font-size: 1.5rem;
+  color: #333;
+  text-align: center;
+}
+
+.message {
+  padding: 12px;
+  border-radius: 6px;
+  margin-bottom: 16px;
+  font-weight: 500;
+}
+
+.message.error {
+  background: #ffe6e6;
+  color: #b71c1c;
+  border-left: 4px solid #d32f2f;
+}
+
+.message.success {
+  background: #e6ffed;
+  color: #1b5e20;
+  border-left: 4px solid #388e3c;
+}
+
+.add-video-form .form-group {
+  margin-bottom: 16px;
+}
+
+.add-video-form label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 500;
+  color: #555;
+}
+
+.add-video-form input[type="text"],
+.add-video-form input[type="file"],
+.add-video-form textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  transition: border-color 0.2s;
+}
+
+.add-video-form input:focus,
+.add-video-form textarea:focus {
+  outline: none;
+  border-color: #3f51b5;
+}
+
+.btn {
+  width: 100%;
+  padding: 12px;
+  background: #3f51b5;
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn:disabled {
+  background: #9fa8da;
+  cursor: not-allowed;
+}
+
+.btn:hover:not(:disabled) {
+  background: #303f9f;
+}

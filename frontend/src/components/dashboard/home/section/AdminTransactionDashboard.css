@@ -1,0 +1,74 @@
+.admin-transaction-dashboard {
+  font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+}
+
+.gradient-text {
+  background: linear-gradient(90deg, #3b82f6 10%, #0ea5e9 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.sticky-filter-area {
+  position: sticky;
+  top: 0;
+  z-index: 11;
+  background: #fff;
+  border-radius: 1rem;
+}
+
+.pending-card {
+  border-left: 6px solid #ffc107;
+  background: #fffbe8;
+  border-radius: 1rem;
+}
+
+.latest-card {
+  border-left: 6px solid #0ea5e9;
+  background: #f2f9fe;
+  border-radius: 1rem;
+}
+
+.latest-7-table-wrap {
+  overflow-x: auto;
+  overflow-y: auto;
+  max-height: 220px;
+}
+
+.latest-7-table th, .latest-7-table td {
+  font-size: 0.96em;
+  vertical-align: middle;
+}
+
+.big-table-wrap {
+  border-radius: 1rem;
+  box-shadow: 0 2px 18px rgba(0,0,0,0.05);
+  padding: 10px;
+  background: #fff;
+}
+
+.big-table th, .big-table td {
+  font-size: 1em;
+  vertical-align: middle;
+}
+
+.sticky-table-header th {
+  position: sticky;
+  top: 0;
+  background: #1e293b;
+  color: #fff;
+  z-index: 2;
+}
+
+.table-dark th, .table-dark td {
+  border-color: #2c394b;
+}
+
+.filter-section label {
+  font-size: 0.96em;
+  color: #0f172a;
+}
+
+.card {
+  border-radius: 1rem !important;
+}

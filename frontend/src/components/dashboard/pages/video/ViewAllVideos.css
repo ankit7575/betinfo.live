@@ -1,0 +1,247 @@
+.video-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px,1fr));
+  gap: 24px;
+  padding: 20px;
+}
+
+.video-item {
+  background: #121212;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+}
+
+.video-wrapper {
+  position: relative;
+}
+
+.video-player {
+  width: 100%;
+  height: auto;
+  display: block;
+  background: black;
+}
+
+.audio-selector {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: rgba(0, 0, 0, 0);
+  padding: 4px 8px;
+  border-radius: 4px;
+}
+
+.audio-selector select {
+  background: #000000;
+  color: #fff;
+  border: none;
+  font-size: 0.9rem;
+  cursor: pointer;
+  outline: none;
+}
+
+/* Status messages */
+.status {
+  text-align: center;
+  padding: 40px;
+  color: #888;
+}
+.status.error {
+  color: #f44336;
+}
+
+
+/* Layout & Typography */
+.tutorial-container {
+  max-width: 900px;
+  margin: 0 auto 60px;
+  padding: 20px;
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  color: #333;
+}
+.tutorial-title {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+  color: #222;
+}
+
+/* Tutorial Sections */
+.tutorial-section {
+  background: #fff;
+  border-radius: 8px;
+  padding: 24px 32px;
+  margin-bottom: 32px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+.tutorial-heading {
+  font-size: 1.75rem;
+  margin-bottom: 16px;
+  color: #111;
+  border-bottom: 2px solid #e0e0e0;
+  padding-bottom: 8px;
+}
+.tutorial-list {
+  list-style: disc inside;
+  margin: 0;
+  padding: 0;
+}
+.tutorial-list li {
+  margin-bottom: 12px;
+  line-height: 1.5;
+}
+
+/* Category Buttons */
+.category-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-bottom: 24px;
+  gap: 12px;
+}
+.category-btn {
+  padding: 8px 16px;
+  background: #f0f0f0;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  transition: all 0.2s;
+}
+.category-btn:hover {
+  background: #e0e0e0;
+}
+.category-btn.active {
+  background: #3f51b5;
+  color: #fff;
+  box-shadow: 0 2px 8px rgba(63,81,181,0.3);
+}
+
+/* Status messages */
+.status {
+  text-align: center;
+  margin: 20px 0;
+  color: #555;
+}
+.status.error {
+  color: #b71c1c;
+}
+
+/* Video list + item (reuse your ViewAllVideos.css) */
+.video-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill,minmax(280px,1fr));
+  gap: 24px;
+}
+.video-item {
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+.video-wrapper {
+  position: relative;
+}
+.video-player {
+  width: 100%;
+  display: block;
+}
+
+.video-list-page {
+  max-width: 900px;
+  margin: 40px auto;
+  font-family: sans-serif;
+}
+
+.category-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.category-buttons button {
+  padding: 6px 12px;
+  border: none;
+  background: #eee;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: background 0.2s;
+}
+.category-buttons button.active,
+.category-buttons button:hover {
+  background: #4285f4;
+  color: white;
+}
+
+.video-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px,1fr));
+  gap: 24px;
+}
+
+.video-item {
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  overflow: hidden;
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.video-wrapper {
+  position: relative;
+}
+
+.video-player {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.audio-selector {
+  position: absolute;
+  bottom: 8px;
+  right: 8px;
+}
+
+.audio-selector select {
+  padding: 4px;
+  border-radius: 4px;
+}
+
+.video-actions {
+  display: flex;
+  justify-content: space-around;
+  padding: 8px;
+  border-top: 1px solid #eee;
+  background: #fafafa;
+}
+
+.video-actions .btn {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.video-actions .btn.edit {
+  background: #4caf50;
+  color: white;
+}
+
+.video-actions .btn.delete {
+  background: #f44336;
+  color: white;
+}
+
+.status {
+  text-align: center;
+  margin: 20px 0;
+}
+.status.error {
+  color: #d32f2f;
+}

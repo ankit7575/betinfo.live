@@ -1,0 +1,74 @@
+/* OpeningBalance.css */
+
+.ob-container {
+
+  padding: 0.5rem;
+
+}
+
+.ob-group {
+  display: flex;
+  align-items: center;
+}
+
+/* Left “addon” heading */
+.ob-header {
+  display: flex;
+  align-items: center;
+  padding: 0.5rem 0.75rem;
+
+  color: #fff;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+
+  border-right: none;
+  border-radius: 4px 0 0 4px;
+  white-space: nowrap;
+}
+
+.ob-title {
+  margin: 0;
+  font-weight: 600;
+}
+
+/* Center input */
+.ob-input {
+  flex: 1;
+  background: #2a2a2a;
+  border: 1px solid #333;
+  border-left: none;
+  border-right: none;
+  border-radius: 0;
+  color: #fff;
+  padding: 0.5rem;
+  transition: background 0.2s, box-shadow 0.2s;
+}
+
+.ob-input:focus {
+  background: #333;
+  box-shadow: 0 0 0 2px rgba(40, 167, 69, 0.4);
+}
+
+/* Right button */
+.ob-btn {
+  background: #28a745;
+  border: none;
+  border-radius: 0 4px 4px 0;
+  padding: 0 1rem;
+  color: #fff;
+  transition: background 0.2s;
+}
+
+.ob-btn:hover:not(:disabled) {
+  background: #218838;
+}
+
+.ob-btn:disabled {
+  background: #6c757d;
+  cursor: not-allowed;
+}
+
+
+.input-group:not(.has-validation)>:not(:last-child):not(.dropdown-toggle):not(.dropdown-menu):not(.form-floating) {
+  color: white;
+}

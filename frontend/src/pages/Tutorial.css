@@ -1,0 +1,121 @@
+/* Container */
+.tutorial-container {
+  max-width: 1620px;
+  margin: 0 auto 80px;
+  padding: 20px;
+  background: #f9f9f9;
+}
+.tutorial-title {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+  color: #222;
+}
+
+/* Category buttons */
+.category-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+.category-btn {
+  padding: 8px 16px;
+  background: #e0e0e0;
+  border: none;
+  border-radius: 20px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.category-btn.active,
+.category-btn:hover {
+  background: #555;
+  color: #fff;
+}
+
+/* Status messages */
+.status {
+  text-align: center;
+  margin: 40px 0;
+  font-size: 1.1rem;
+}
+.status.error {
+  color: #d00;
+}
+
+/* Use Bootstrap row on .video-list */
+.video-list {
+  margin-left: -12px;
+  margin-right: -12px;
+}
+
+/* Each video (fills its col-6) */
+.video-item {
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* Thumbnail with overlay */
+.video-thumb {
+  position: relative;
+  width: 100%;
+  height: 0;
+  padding-bottom: 56.25%; /* 16:9 */
+  overflow: hidden;
+}
+.video-thumb video {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Dropdown overlay */
+.lang-overlay {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  background: rgba(0,0,0,0.6);
+  padding: 4px;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.lang-overlay select {
+  background: transparent;
+  color: #fff;
+  border: 1px solid #ccc;
+  min-width: 100px;
+}
+.lang-overlay option {
+  color: #000;
+}
+.overlay-spinner {
+  color: #fff;
+}
+
+/* Details under video */
+.video-details {
+  padding: 12px 16px;
+}
+.video-title {
+  margin: 0;
+  font-size: 1.2rem;
+  color: #111;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.video-category {
+  margin: 6px 0 0;
+  color: #777;
+  font-size: 0.9rem;
+}

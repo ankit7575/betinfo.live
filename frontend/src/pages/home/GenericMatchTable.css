@@ -1,0 +1,239 @@
+:root {
+  --gmt-bg: #ffffff;
+  --gmt-border: #e9edf3;
+  --gmt-muted: #6b7280;
+  --gmt-text: #101828;
+  --gmt-accent: #0d6efd;
+  --gmt-soft: #f6f8fb;
+  --gmt-badge-bg: #eef2ff;
+  --gmt-badge-text: #3147d1;
+  --gmt-danger-bg: #fff2f2;
+  --gmt-danger-text: #b42318;
+  --gmt-shadow: 0 10px 24px rgba(16, 24, 40, 0.04), 0 3px 8px rgba(16, 24, 40, 0.06);
+}
+
+/* Card */
+.gmtCard {
+  background: var(--gmt-bg);
+  border: 1px solid var(--gmt-border);
+  border-radius: 16px;
+  box-shadow: var(--gmt-shadow);
+  padding: 14px 14px 0 14px;
+}
+
+/* Header */
+.gmtHeader {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 6px 2px 10px 2px;
+}
+
+.gmtTitleWrap {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.gmtTitle {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 800;
+  color: var(--gmt-text);
+  letter-spacing: .2px;
+}
+
+.gmtSubtitle {
+  font-size: 13px;
+  color: var(--gmt-muted);
+}
+
+.gmtHeaderMeta {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.gmtChip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: var(--gmt-text);
+  background: var(--gmt-soft);
+  border: 1px solid var(--gmt-border);
+  padding: 6px 10px;
+  border-radius: 999px;
+}
+
+.gmtChip .i {
+  opacity: .8;
+}
+
+.gmtChip--pulse {
+  position: relative;
+  overflow: hidden;
+}
+.gmtChip--pulse::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, transparent, rgba(0,0,0,.05), transparent);
+  animation: gmtPulse 1.6s infinite;
+}
+@keyframes gmtPulse {
+  0% { transform: translateX(-100%); }
+  60% { transform: translateX(100%); }
+  100% { transform: translateX(100%); }
+}
+
+/* Alert */
+.gmtAlert {
+  margin: 8px 2px 10px 2px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: var(--gmt-danger-bg);
+  color: var(--gmt-danger-text);
+  border: 1px solid #ffd9d9;
+  font-size: 14px;
+}
+
+/* Empty state */
+.gmtEmpty {
+  text-align: center;
+  padding: 32px 16px 22px;
+  color: var(--gmt-muted);
+}
+.gmtEmptyIcon {
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+.gmtEmptyTitle {
+  font-weight: 700;
+  font-size: 16px;
+  margin-bottom: 4px;
+  color: var(--gmt-text);
+}
+.gmtEmptyText {
+  font-size: 13px;
+}
+
+/* Table */
+.gmtTableWrap {
+  max-height: 62vh;
+  overflow: auto;
+  border-top: 1px dashed var(--gmt-border);
+  padding-top: 6px;
+}
+
+.gmtTable {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+.gmtTable thead th {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: #f9fafb;
+  color: #667085;
+  font-weight: 700;
+  font-size: 12.5px;
+  text-transform: uppercase;
+  letter-spacing: .6px;
+  padding: 12px 10px;
+  border-bottom: 1px solid var(--gmt-border);
+}
+
+.gmtTable tbody td {
+  font-size: 14px;
+  padding: 14px 10px;
+  border-bottom: 1px solid #f2f4f7;
+  color: var(--gmt-text);
+  vertical-align: top;
+}
+
+.gmtTable tbody tr:hover {
+  background: #fcfdff;
+}
+
+.gmtRow td:first-child .gmtMatchTitle {
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 4px;
+}
+.gmtRow td:first-child .gmtMatchSub {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--gmt-muted);
+  font-size: 12.5px;
+}
+.gmtRow .gmtMatchSub .i {
+  opacity: .6;
+}
+
+/* Th icons */
+.thIcon {
+  display: inline-flex;
+  align-items: center;
+  margin-right: 6px;
+  opacity: .7;
+}
+
+/* Badge */
+.gmtBadge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 34px;
+  height: 24px;
+  padding: 0 10px;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--gmt-badge-text);
+  background: var(--gmt-badge-bg);
+  border: 1px solid #dfe3ff;
+  border-radius: 999px;
+}
+.gmtBadge--muted {
+  color: #475467;
+  background: #f2f4f7;
+  border-color: var(--gmt-border);
+}
+
+/* Skeleton rows */
+.is-skeleton td {
+  height: 58px;
+}
+.sk {
+  border-radius: 6px;
+  background: linear-gradient(90deg, #eef1f6 20%, #f5f7fb 40%, #eef1f6 60%);
+  background-size: 200% 100%;
+  animation: gmtShimmer 1.2s ease-in-out infinite;
+}
+.sk.sk-title { width: 60%; height: 14px; margin-bottom: 8px; }
+.sk.sk-sub { width: 40%; height: 10px; }
+.sk.sk-line { width: 70%; height: 12px; }
+.sk.sk-line.short { width: 40%; }
+.sk.sk-badge { width: 44px; height: 22px; border-radius: 999px; }
+
+@keyframes gmtShimmer {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+/* Responsive tweaks */
+@media (max-width: 720px) {
+  .gmtHeader {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .gmtTable thead th:nth-child(5),
+  .gmtTable tbody td:nth-child(5) {
+    display: none; /* hide TZ on small screens */
+  }
+}

@@ -1,0 +1,182 @@
+/* Container */
+.sportsWrap {
+  position: relative;
+  background: transparent;
+}
+
+/* Header row */
+.sportsTitleRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .75rem;
+  margin-bottom: .75rem;
+}
+.sportsTitle {
+  color: #fff;
+  font-size: 1.1rem;
+  margin: 0;
+}
+.sportsRight {
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+}
+
+/* Search */
+.searchBox {
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.12);
+  border-radius: 999px;
+  padding: .35rem .75rem;
+  color: #cfd3dc;
+  min-width: 190px;
+}
+.searchBox input {
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #e9edf5;
+  width: 100%;
+  font-size: 0.9rem;
+}
+.searchBox input::placeholder { color: #9aa2b1; }
+
+/* --- MOBILE-FIRST: horizontal chip rail --- */
+.sportsRail {
+  position: relative;
+  margin-bottom: .5rem;
+}
+.railInner {
+  display: flex;
+  gap: .5rem;
+  overflow-x: auto;
+  padding: .25rem 0 .5rem;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none; /* Firefox */
+}
+.railInner::-webkit-scrollbar { display: none; }
+
+.sportPillBtn {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  gap: .5rem;
+  padding: .45rem .8rem;
+  border-radius: 999px;
+  border: 1px solid rgba(255,255,255,0.13);
+  background: rgba(255,255,255,0.05);
+  color: #e8ecf7;
+  cursor: pointer;
+  scroll-snap-align: start;
+  transition: transform .15s ease, background .15s ease, border-color .15s ease;
+  white-space: nowrap;
+}
+.sportPillBtn:hover { transform: translateY(-1px); }
+.sportPillBtn.is-active {
+  background: linear-gradient(180deg,#1f8efa,#0d67d8);
+  border-color: rgba(13,103,216,0.8);
+  color: #fff;
+  box-shadow: 0 4px 14px rgba(15, 98, 212, 0.35);
+}
+.pillIcon { display: inline-flex; opacity: .95; }
+.pillLabel { font-size: .92rem; line-height: 1; }
+
+/* Skeletons for rail */
+.sportPillBtn.is-skeleton {
+  pointer-events: none;
+  gap: .4rem;
+}
+.sk {
+  display: inline-block;
+  background: linear-gradient(90deg, rgba(255,255,255,0.09), rgba(255,255,255,0.16), rgba(255,255,255,0.09));
+  background-size: 200% 100%;
+  animation: sk 1.2s linear infinite;
+}
+.sk.sk-dot { width: 16px; height: 16px; border-radius: 50%; }
+.sk.sk-line { width: 68px; height: 12px; border-radius: 6px; }
+@keyframes sk { to { background-position: -200% 0; } }
+
+/* Edge fade hints on mobile rail */
+.fadeEdge {
+  position: absolute;
+  top: 0; bottom: 0;
+  width: 40px;
+  pointer-events: none;
+}
+.fadeEdge.left {
+  left: 0;
+  background: linear-gradient(90deg, rgba(17,20,29,1), rgba(17,20,29,0));
+}
+.fadeEdge.right {
+  right: 0;
+  background: linear-gradient(270deg, rgba(17,20,29,1), rgba(17,20,29,0));
+}
+
+/* Desktop rail controls (hidden on mobile) */
+.railCtrl {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  height: 34px;
+  width: 34px;
+  border-radius: 50%;
+  border: 1px solid rgba(255,255,255,0.12);
+  background: rgba(255,255,255,0.06);
+  color: #e8ecf7;
+  display: flex; align-items: center; justify-content: center;
+  cursor: pointer;
+}
+.railCtrl.left { left: 6px; }
+.railCtrl.right { right: 6px; }
+.railCtrl:hover { background: rgba(255,255,255,0.12); }
+
+/* --- DESKTOP/TABLET GRID --- */
+.sportsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+  gap: .6rem;
+  margin-top: .5rem;
+}
+
+.sportCardBtn {
+  display: flex;
+  align-items: center;
+  gap: .65rem;
+  border-radius: 14px;
+  padding: .7rem .85rem;
+  border: 1px solid rgba(255,255,255,0.12);
+  background: rgba(255,255,255,0.04);
+  color: #e8ecf7;
+  cursor: pointer;
+  transition: transform .15s ease, border-color .15s ease, background .15s ease, box-shadow .15s ease;
+}
+.sportCardBtn:hover { transform: translateY(-1px); border-color: rgba(255,255,255,0.18); }
+.sportCardBtn.is-active {
+  background: linear-gradient(180deg,#1f8efa,#0d67d8);
+  border-color: rgba(13,103,216,0.8);
+  box-shadow: 0 4px 18px rgba(15, 98, 212, 0.35);
+}
+.sportIcon { display: inline-flex; }
+.sportBody { display: grid; }
+.sportName { font-size: .98rem; }
+
+/* Skeletons for grid */
+.sportCardBtn.is-skeleton { cursor: default; }
+.sk.sk-icon { width: 20px; height: 20px; border-radius: 6px; }
+.sk.sk-line { width: 120px; height: 14px; border-radius: 6px; }
+
+/* Error */
+.sportsError {
+  color: #ffb2b2;
+  background: rgba(255,0,0,0.08);
+  border: 1px solid rgba(255,0,0,0.2);
+  padding: .6rem .8rem;
+  border-radius: 10px;
+  margin-top: .75rem;
+}
+
